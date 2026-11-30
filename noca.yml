@@ -1,0 +1,50 @@
+repo: employee-onboarding-demo
+title: Build a fictional new-hire onboarding page
+github: https://github.com/diom-noca/employee-onboarding-demo
+pages: https://diom-noca.github.io/employee-onboarding-demo/
+one_liner: A prompt builds a public onboarding page for Maya Cohen, with an approval status and a record download. It does not connect to an HR system.
+product: Employee onboarding automation
+product_url: https://noca.ai/solutions/employee-onboarding/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=employee-onboarding-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=employee-onboarding-demo
+sample_href:
+topics:
+  - employee-onboarding
+  - hr
+  - approvals
+  - no-code
+  - forms
+related:
+  products:
+    - name: Employee onboarding automation
+      url: https://noca.ai/solutions/employee-onboarding/
+    - name: AI Form Builder
+      url: https://noca.ai/ai-form-builder/
+    - name: E-Signature
+      url: https://noca.ai/e-signature/
+    - name: Document Generation
+      url: https://noca.ai/document-generation/
+  solution:
+    name: Employee onboarding automation
+    url: https://noca.ai/solutions/employee-onboarding/
+  customer:
+    name: All customer stories
+    url: https://noca.ai/customers/
+  comparison:
+    name: Noca vs Zapier
+    url: https://noca.ai/compare/noca-vs-zapier/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live HR system?
+    a: No. Harbor Analytics GmbH, Northwind Labs, and Maya Cohen are fictional. Do not add a live HR system connection to this sample.
+  - q: What should happen when the approval status changes?
+    a: The page should download an updated onboarding record. A dialog with only Done is not enough for this demo.
+  - q: Can I run this from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server, once a real connection exists. Do not paste a workspace URL into this repo.
+  - q: Why is there no local script?
+    a: A local script would not show the Noca solution. The published page is the demo.
+  - q: How is this different from the vendor onboarding demo?
+    a: The vendor demo is a supplier record. This demo is a new hire, with a start date, a role, and equipment.

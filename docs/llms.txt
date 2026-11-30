@@ -1,0 +1,7 @@
+# Build a fictional new-hire onboarding page
+
+A prompt builds a public onboarding page for Maya Cohen, with an approval status and a record download. It does not connect to an HR system.
+
+Product: https://noca.ai/solutions/employee-onboarding/
+Source: https://github.com/diom-noca/employee-onboarding-demo
+Organization: https://noca.ai/llms.txt
