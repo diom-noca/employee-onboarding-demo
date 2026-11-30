@@ -1,4 +1,4 @@
-# Build a fictional new-hire onboarding page
+# Employee onboarding: approve a new hire and download the record
 
 [Employee onboarding automation](https://noca.ai/solutions/employee-onboarding/) is the Noca solution this demo belongs to. This repository holds a short prompt for a public page with fictional data. It does not connect to a live system.
 

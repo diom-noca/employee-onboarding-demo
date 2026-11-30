@@ -1,5 +1,5 @@
 repo: employee-onboarding-demo
-title: Build a fictional new-hire onboarding page
+title: Employee onboarding: approve a new hire and download the record
 github: https://github.com/diom-noca/employee-onboarding-demo
 pages: https://diom-noca.github.io/employee-onboarding-demo/
 one_liner: A prompt builds a public onboarding page for Maya Cohen, with an approval status and a record download. It does not connect to an HR system.
